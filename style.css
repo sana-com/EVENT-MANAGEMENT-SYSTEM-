@@ -1,0 +1,123 @@
+/* assets/css/style.css */
+
+:root {
+    --primary-dark: #45462A;
+    --accent-red: #6B2C2C;
+    --warm-sand: #D8C3A5;
+    --bg-white: #FFFFFF;
+    --text-dark: #2C2C2C;
+    --border-color: #E5E0D8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-white);
+    color: var(--text-dark);
+    font-family: 'Book Antiqua', Palatino, 'Palatino Linotype', Georgia, serif;
+    line-height: 1.6;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6, .brand-title {
+    font-family: 'Baskerville', 'Baskerville Old Face', 'Hoefler Text', Garamond, serif;
+    color: var(--primary-dark);
+    letter-spacing: 0.5px;
+}
+
+/* Navbar */
+.luxury-navbar {
+    background-color: var(--bg-white);
+    border-bottom: 2px solid var(--warm-sand);
+    padding: 1.2rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.luxury-navbar .brand {
+    font-family: 'Baskerville', serif;
+    font-size: 1.6rem;
+    color: var(--primary-dark);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    font-family: 'Book Antiqua', serif;
+    text-decoration: none;
+    color: var(--primary-dark);
+    font-size: 1.05rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-red);
+}
+
+/* Buttons */
+.btn-luxury {
+    background-color: var(--primary-dark);
+    color: var(--bg-white);
+    padding: 0.7rem 1.6rem;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Book Antiqua', serif;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-luxury:hover {
+    background-color: var(--accent-red);
+    transform: translateY(-1px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid var(--primary-dark);
+    color: var(--primary-dark);
+    padding: 0.7rem 1.6rem;
+    border-radius: 4px;
+    font-family: 'Book Antiqua', serif;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-dark);
+    color: var(--bg-white);
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+    min-height: 70vh;
+}
+
+/* Footer */
+.luxury-footer {
+    border-top: 1px solid var(--warm-sand);
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.95rem;
+    color: var(--primary-dark);
+    background-color: var(--bg-white);
+}
